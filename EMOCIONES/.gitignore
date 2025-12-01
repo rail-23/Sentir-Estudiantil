@@ -1,9 +1,25 @@
-# Carpetas de configuración
+# Configuración de entorno local
 .idea/
+.vscode/
 .expo/
+.expo-shared/
 
-# Dependencias
+# Dependencias (se regeneran con npm install)
 node_modules/
 
-# Archivos temporales
+# Archivos de lock y logs
 *.log
+package-lock.json
+yarn.lock
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de entorno
+.env
+.env.local
+
+# Carpetas de compilación (si usas build o dist)
+build/
+dist/
